@@ -1,4 +1,4 @@
-const STORAGE_KEY = "bcs504l_Jeevitha_diary_entries";
+const STORAGE_KEY = "bcs504l_Shreyas gowda t g_diary_entries";
 
 const diaryForm = document.getElementById("diaryForm");
 const formTitle = document.getElementById("formTitle");
