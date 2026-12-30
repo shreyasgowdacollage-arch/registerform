@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jeevitha E | BCS504L Part B - Diary Manager</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <div class="container header-content">
+      <div>
+        <h1>Internship Diary Manager</h1>
+        <p class="subtitle">Jeevitha E &bull; 4PM24CS060 &bull; 5th Sem CSE, Sec A &bull; PESITM</p>
+      </div>
+      <div class="stats">
+        <span id="entryCount">0 Entries</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="card form-section">
+      <h2 id="formTitle">Add Weekly / Daily Entry</h2>
+      <form id="diaryForm">
+        <input type="hidden" id="editId">
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="entryDate">Date</label>
+            <input type="date" id="entryDate" required>
+          </div>
+          <div class="form-group">
+            <label for="entryWeek">Week</label>
+            <select id="entryWeek" required>
+              <option value="Week 1">Week 1</option>
+              <option value="Week 2">Week 2</option>
+              <option value="Week 3">Week 3</option>
+              <option value="Week 4">Week 4</option>
+              <option value="Week 5">Week 5</option>
+              <option value="Week 6">Week 6</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="entryTitle">Title / Task</label>
+          <input type="text" id="entryTitle" placeholder="e.g., Built responsive navigation bar" required>
+        </div>
+
+        <div class="form-group">
+          <label for="entryNotes">Description / Key Learnings</label>
+          <textarea id="entryNotes" rows="4" placeholder="Summarize what you worked on, challenges faced, and outcomes..." required></textarea>
+        </div>
+
+        <div class="form-actions">
+          <button type="submit" class="btn btn-primary" id="saveBtn">Save Entry</button>
+          <button type="button" class="btn btn-secondary hidden" id="cancelEditBtn">Cancel Edit</button>
+        </div>
+      </form>
+    </section>
+
+    <section class="toolbar">
+      <input type="search" id="searchInput" placeholder="Search entries by title or keyword...">
+      <select id="weekFilter">
+        <option value="All">All Weeks</option>
+        <option value="Week 1">Week 1</option>
+        <option value="Week 2">Week 2</option>
+        <option value="Week 3">Week 3</option>
+        <option value="Week 4">Week 4</option>
+        <option value="Week 5">Week 5</option>
+        <option value="Week 6">Week 6</option>
+      </select>
+      <button type="button" class="btn btn-outline" id="clearAllBtn">Clear All</button>
+    </section>
+
+    <section id="entriesList" class="entries-grid"></section>
+    <p id="emptyState" class="empty-state hidden">No diary entries found. Add your first entry above.</p>
+  </main>
+
+  <footer>
+    <div class="container">
+      &copy; 2026 Jeevitha E(4PM24CS060) &bull; PESITM, Shivamogga &bull; BCS504L Part B
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
