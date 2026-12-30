@@ -1,7 +1,7 @@
 # BCS504L Part B - Internship Diary Manager (Jeevan U S)
 
-- **Student Name:** Jeevitha E
-- **USN:** 4PM24CS060
+- **Student Name:** Shreyas gowda t g
+- **USN:** 4PM24CS142
 - **Semester & Section:** 5th Semester, Section A, CSE
 - **Institution:** PES Institute of Technology and Management (PESITM), Shivamogga
 - **University Scheme:** VTU 2022 Scheme
